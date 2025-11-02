@@ -1,0 +1,6 @@
+/* Custom app styles */
+.app-container {
+  @apply min-h-screen bg-gray-50;
+}
+
+/* Additional custom styles can be added here */
